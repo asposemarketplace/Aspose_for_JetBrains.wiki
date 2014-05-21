@@ -14,3 +14,28 @@ Aspose Plugin can be easily installed from IntelliJ IDEA Plugins Repository enli
 This plugin will introduce new project type ![](http://i.imgur.com/pSzXeow.png)**Aspose Applcation** into IntelliJ IDEA, which will enable to create Aspose Java API Project.
 
 ### ![](http://i.imgur.com/rJgwZsF.png)Aspose Application
+The desired Aspose APIs can be selected to include in your Java application when creating a new project.
+
+    1. Select New Project.
+    2. Select Aspose Application
+    3. Click Next.
+
+![](http://i.imgur.com/EV0Az8m.png)
+
+    4. Select Aspose Components from the list and click Next.
+
+![](http://i.imgur.com/i9bVX0R.png)
+
+    5. Provide a Project Name and Location just like when creating any Java application. 
+
+![](http://i.imgur.com/vWzVs9K.png)
+
+    6. Click Finish.
+       This downloads the selected libraries.
+
+![](http://i.imgur.com/XeanT2Z.png)
+
+An Aspose API Java project is created and the downloaded Aspose API JARs are added to the classpath.
+
+![](http://i.imgur.com/oUkTqN5.png)
+
