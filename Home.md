@@ -4,8 +4,8 @@ Aspose created Plugin for JetBrains IDE that let you use Aspose API within the I
 
 ## How to Install Aspose Plugin for your favorite IntelliJ IDEA
 
-Aspose Project Wizard plugin is listed on the official site of IntelliJ IDEA at http://plugins.jetbrains.com/plugin/7461, hence you don't need to download it manually and install from disk still there is option is available on IntelliJ IDEA.
+Aspose Project Wizard plugin is listed on the official site of IntelliJ IDEA at http://plugins.jetbrains.com plugin/7461, hence you don't need to download it manually and install from disk however still there is an option exists IntelliJ IDEA.
 
-Aspose Plugin can be easily installed from Pluginz Repository enlisting the Aspose Project Wizard plugin (To open it, select Settings from the File menu then Click -> Plugins -> Browse repositories in IntelliJ IDEA).
+Aspose Plugin can be easily installed from IntelliJ IDEA Plugins Repository enlisting the Aspose Project Wizard plugin (To open it, select Settings from the File menu then Click -> Plugins -> Browse repositories in IntelliJ IDEA).
 
 
