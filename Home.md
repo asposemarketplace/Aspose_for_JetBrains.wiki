@@ -45,6 +45,6 @@ You can now start building your own application with [Aspose APIs](http://www.as
 
 * [Aspose Java Components](http://www.aspose.com/java/total-component.aspx)
 
-* [Download Aspose NetBeans Plugin for Manual Installation](http://plugins.jetbrains.com/plugin/7461)
+* [Download Aspose IntelliJ IDEA Plugin for Manual Installation](http://plugins.jetbrains.com/plugin/7461)
 
-* [Video Demo Showing using Aspose API in IntelliJ IDEA](http://youtu.be/tQyk10MXbGw)
+* [Video Demo Showing creating Aspose API Java Project in IntelliJ IDEA](http://youtu.be/tQyk10MXbGw)
