@@ -9,4 +9,4 @@ Aspose Project Wizard plugin is listed on the [official website](http://plugins.
 
 Aspose Plugin can be easily installed from IntelliJ IDEA Plugins Repository enlisting the Aspose Project Wizard plugin (To open it, select Settings from the File menu then Click -> Plugins -> Browse repositories in IntelliJ IDEA).
 
-![](http://postimg.org/image/y33g2975r/)
+![dgxfh](http://postimg.org/image/y33g2975r/)
