@@ -16,21 +16,21 @@ This plugin will introduce new project type ![](http://i.imgur.com/pSzXeow.png)*
 ### ![](http://i.imgur.com/rJgwZsF.png)Aspose Application
 The desired [Aspose APIs](http://www.aspose.com/java/total-component.aspx) can be selected to include in your Java application when creating a new project.
 
-    1. Select **New Project**.
-    2. Select **Aspose Application**
-    3. Click **Next**.
+    1. Select New Project.
+    2. Select Aspose Application
+    3. Click Next.
 
 ![](http://i.imgur.com/EV0Az8m.png)
 
-    4. Select **Aspose API(s)** from the list and click Next.
+    4. Select Aspose API(s) from the list and click Next.
 
 ![](http://i.imgur.com/i9bVX0R.png)
 
-    5. Provide a **Project Name** and **Location** just like when creating any Java application. 
+    5. Provide a Project Name and Location just like when creating any Java application. 
 
 ![](http://i.imgur.com/vWzVs9K.png)
 
-    6. Click **Finish**.
+    6. Click Finish.
        This downloads the selected libraries.
 
 ![](http://i.imgur.com/XeanT2Z.png)
