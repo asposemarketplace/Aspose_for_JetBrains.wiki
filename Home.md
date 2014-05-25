@@ -1,4 +1,3 @@
-
 ### Aspose Java API Integration with JetBrains IDE
 
 Aspose has created a plugin for the JetBrains IDE that lets Java developers download and install Aspose APIs from within IntelliJ IDEA. By using the plugin’s Aspose Project Wizard feature and selecting the required Aspose APIs in this step by step wizard, the plugin creates a Java project where you can just start using the Aspose APIs powerful file processing features. A cool thing about this plugin is that is integrates with IntelliJ IDEA in the native flow.
@@ -23,7 +22,7 @@ The desired [Aspose APIs](http://www.aspose.com/java/total-component.aspx) can b
     2. Select Aspose Application
     3. Click Next.
 
-![](http://i.imgur.com/EV0Az8m.png)
+![](http://i.imgur.com/iC31rPP.png)
 
     4. Select Aspose API(s) from the list and click Next.
 
