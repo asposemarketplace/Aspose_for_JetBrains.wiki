@@ -46,7 +46,8 @@ You can now start building your own application with [ Aspose APIs](http://www.a
 
 ### [](https://github.com/asposemarketplace/Aspose_for_JetBrains/wiki/Home/_edit#important-links)Important Links
 
-*   [Aspose Java Examples](https://bitbucket.org/asposemarketplace/aspose-for-jetbrains/wiki/Aspose%20Example "Aspose Java Example") (new feature!)
+*   [Aspose Java Examples](
+https://github.com/asposemarketplace/Aspose_for_JetBrains/wiki/Aspose-Example "Aspose Java Example") (new feature!)
 
 *   [Aspose Java Components](http://www.aspose.com/java/total-component.aspx)
 
