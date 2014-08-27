@@ -1,52 +1,44 @@
-### Aspose Java API Integration with JetBrains IDE
+# Aspose for JetBrains
 
-Aspose has created a plugin for the JetBrains IDE that lets Java developers download and install Aspose APIs from within IntelliJ IDEA. By using the plugin’s Aspose Project Wizard feature and selecting the required Aspose APIs in this step by step wizard, the plugin creates a Java project where you can just start using the Aspose APIs powerful file processing features. A cool thing about this plugin is that is integrates with IntelliJ IDEA in the native flow.
+Aspose for JetBrains allows developers to create an Aspose Java project through plugin provided Aspose Project Wizard. The wizard enables the developers to select and download the latest Aspose libraries and samples / example codes of them.
 
-### How to Install Aspose Plugin for your favorite IntelliJ IDEA
+This plugin helps you to explore Aspose Java APIs inside your favorite IntelliJ IDE.
 
-The Aspose Project Wizard plugin is listed on IntelliJ IDEA’s [official website](http://plugins.jetbrains.com plugin/7461), so you don’t need to download it manually and install it from disk, but an option still exists in IntelliJ IDEA.
+*   Aspose Project Wizard creates a new project by downloading and referencing libraries of Aspose Java APIs.
+*   Aspose Project wizard allows you to select API from Aspose Java product lines like Aspose.Cells for Java and Aspose.Words for Java.
+*   Once specific API is selected, its reference is automatically downloaded from Aspose servers and referenced in classpath of the project.
+*   Once project is created using New Project -> Aspose Application, user can then add Aspose samples using File Menu-> New -> **Aspose Example**.
+*   Available samples are displayed in tree format from where user can select one.
+*   Selected sample will be added to current project including source files and required data files.
+*   New created project is ready to debug/evaluate, all references are automatically added.
 
-Aspose Plugin can be easily installed from the IntelliJ IDEA Plugins Repository enlisting the **Aspose Project Wizard** plugin. To open it:
+With this plugin, you never need to check for new releases of Aspose components. Whenever a new release is published, you will be notified while creating project and you can also check release notes to save your time. 
 
-    1. Select Settings from the File menu.
-    2. Click Plugins, then browse the repositories in IntelliJ IDEA.
+# How to use Aspose Project Wizard on JetBrains ...
 
-![](http://i.imgur.com/VQSXFHU.png)
+[Continue reading →](https://bitbucket.org/asposemarketplace/aspose-for-jetbrains/wiki/Aspose%20Project%20Wizard)
 
-This plugin will introduce new project type - ![](http://i.imgur.com/pSzXeow.png)**Aspose Applcation** - into IntelliJ IDEA, which will enable you to create Aspose Java API projects.
+## Latest Release - Ver 1.1
 
-### ![](http://i.imgur.com/rJgwZsF.png)Aspose Application
-The desired [Aspose APIs](http://www.aspose.com/java/total-component.aspx) can be selected to be include in your Java application when creating a new project.
+**New Features**
 
-    1. Select New Project.
-    2. Select Aspose Application
-    3. Click Next.
+Latest Release v1.1 of Aspose Java plugin for JetBrains IDE, provides the support of getting Aspose Java API samples through **Aspose Example** option in New menu as following:
 
-![](http://i.imgur.com/iC31rPP.png)
+1.  First Create Java Project by using plugin provided Aspose Project Wizard
+2.  **Right Click** on Project or Select **File** Menu
+3.  Select **New**, You will come up with a New Menu options enlisting **Aspose Example** option on top.
+4.  Select **Aspose Example** Option
+5.  Aspose Example Dialog will appears, on selecting Aspose Java API from drop down list, numbers of available selected Aspose Java API samples will appears in tree like style list, by selecting any example (and clicking on Create), its sample code will be created along with the required data file for it within the project **src **folder.
 
-    4. Select Aspose API(s) from the list and click Next.
+Finally, the downloaded / created example is ready to be evaluated / enhanced as per your usage requirement.
 
-![](http://i.imgur.com/i9bVX0R.png)
+For the complete detail please check the following step by step wiki documentation, [click here](https://bitbucket.org/asposemarketplace/aspose-for-jetbrains/wiki/Aspose%20Example "AsposeExample")
 
-    5. Provide a Project Name and Location just like when creating any Java application. 
+# How to configure source code of Aspose Project Wizard
 
-![](http://i.imgur.com/vWzVs9K.png)
+Below simple steps will smoothly lead to successful configuration of Aspose Project Wizard source code in IntelliJ IDE
 
-    6. Click Finish.
-       This downloads the selected libraries.
-
-![](http://i.imgur.com/XeanT2Z.png)
-
-An Aspose API Java project is created and the downloaded Aspose API JARs are added to the classpath.
-
-![](http://i.imgur.com/oUkTqN5.png)
-
-You can now start building your own application with [Aspose APIs](http://www.aspose.com/java/total-component.aspx)
-
-### Important Links
-
-* [Aspose Java Components](http://www.aspose.com/java/total-component.aspx)
-
-* [Download Aspose IntelliJ IDEA Plugin for Manual Installation](http://plugins.jetbrains.com/plugin/7461)
-
-* [Video Demo Showing creating Aspose API Java Project in IntelliJ IDEA](http://youtu.be/tQyk10MXbGw)
+1.  Download / Clone the source code.
+2.  Choose File -> Open Project
+3.  Browse to the project source that is just downloaded in above step and open the project.
+4.  Aspose for IntelliJ plugin code is now ready to enhance.
