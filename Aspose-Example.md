@@ -6,10 +6,10 @@ First of all create a Java Project by using **Aspose Project Wizard, ** by selec
 
 For complete step by step wiki about Aspose Project Wizard for creating project, [ click here](https://github.com/asposemarketplace/Aspose_for_JetBrains/wiki/Aspose-Project-Wizard "Aspose Project Wizard for JetBrains IDE")
 
-For *Aspose Examples,* here is the complete step by step flow of getting Aspose Java API Examples into your IntelliJ Java Project :
+For **Aspose Examples,** here is the complete step by step flow of getting Aspose Java API Examples into your IntelliJ Java Project :
 
-1.  Select *New* from the *File* menu OR Right Click on the created Project.
-2.  Click *Aspose Example*
+1.  Select **New** from the **File** menu OR Right Click on the created Project.
+2.  Click **Aspose Example**
 
     **![Aspose Example option](http://i.imgur.com/yk7rgRn.png)**
 
