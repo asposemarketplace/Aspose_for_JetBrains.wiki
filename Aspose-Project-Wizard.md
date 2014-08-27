@@ -20,8 +20,8 @@ This plugin will introduce a new project type &ndash; ![ Aspose API for Java Int
 The desired [Aspose APIs](http://www.aspose.com/java/total-component.aspx) can be selected to be included in your Java application when creating a new project.
 
 1. Select **New Project**.
- 2. Select **Aspose Application**
- 3. Click **Next**.
+2. Select **Aspose Application**
+3. Click **Next**.
 
 ![](http://i.imgur.com/iC31rPP.png)
 
