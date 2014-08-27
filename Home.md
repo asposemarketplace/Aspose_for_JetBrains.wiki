@@ -16,7 +16,7 @@ With this plugin, you never need to check for new releases of Aspose components.
 
 # How to use Aspose Project Wizard on JetBrains ...
 
-[Continue reading →](https://bitbucket.org/asposemarketplace/aspose-for-jetbrains/wiki/Aspose%20Project%20Wizard)
+[Continue reading →](https://github.com/asposemarketplace/Aspose_for_JetBrains/wiki/Aspose-Project-Wizard)
 
 ## Latest Release - Ver 1.1
 
