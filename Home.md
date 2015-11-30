@@ -1,9 +1,8 @@
-# Aspose.Total Java for IntelliJ IDEA 
-## (formerly: Aspose for JetBrains)
+# Aspose.Total Java for IntelliJ IDEA (formerly: Aspose for JetBrains)
 
-Aspose for JetBrains allows developers to create an Aspose Java project through plugin provided Aspose Project Wizard. The wizard enables the developers to select and download the latest Aspose libraries and samples / example codes of them.
+Aspose.Total Java for IntelliJ IDEA allows developers to create Aspose Java project through plugin provided Aspose Project Wizard. The wizard enables the developers to select and download the latest Aspose Java APIs and sample example codes.
 
-This plugin helps you to explore Aspose Java APIs inside your favorite IntelliJ IDE.
+This plugin helps you to explore Aspose Java APIs inside your favorite IntelliJ IDEA.
 
 *   Aspose Project Wizard creates a new project by downloading and referencing libraries of Aspose Java APIs.
 *   Aspose Project wizard allows you to select API from Aspose Java product lines like Aspose.Cells for Java and Aspose.Words for Java.
@@ -15,26 +14,43 @@ This plugin helps you to explore Aspose Java APIs inside your favorite IntelliJ 
 
 With this plugin, you never need to check for new releases of Aspose components. Whenever a new release is published, you will be notified while creating project and you can also check release notes to save your time. 
 
-# How to use Aspose Project Wizard on JetBrains ...
+# [How to use Aspose Project Wizard in IntelliJ IDEA !](http://www.aspose.com/docs/display/totaljava/1.2.2+Using+Aspose.Total+Java+for+IntelliJ+IDEA)
+[Click here](http://www.aspose.com/docs/display/totaljava/1.2.2+Using+Aspose.Total+Java+for+IntelliJ+IDEA)
 
-[Continue reading →](https://github.com/asposemarketplace/Aspose_for_JetBrains/wiki/Aspose-Project-Wizard)
+## [Plugin Documentation](http://www.aspose.com/docs/display/totaljava/1.+Aspose.Total+Java+for+IntelliJ+IDEA)
 
-# Latest Release - Ver 1.2
+For the complete documentation of this Intellij IDEA plugin, [please go through this wiki - click here](http://www.aspose.com/docs/display/totaljava/1.+Aspose.Total+Java+for+IntelliJ+IDEA)
+
+# Latest Release - Ver 1.4 (Critical: Aspose Examples Wizard will only work with this latest update)
 
 **New Features**
 
-New! Aspose Java Product support is Added, in 
+* Aspose.OCR for Java Examples are now available in Aspose Examples Wizard of your favorite InteliJ IDEA
+* Supports and Tested with latest IntelliJ IDEA v.14.0.1, v.14.1.5 and v.15.0.1
 
-Aspose Project Wizard/Aspose API Examples for following products:
+# Release - Ver 1.3 and 1.3.1
 
-1. Aspose.Diagram
-2. Aspose.Tasks
+**New Features**
+
+* Aspose Java vs Apache POI Examples available in Aspose Examples Wizard.
+* User experience improved. GUI improvements / Progress Monitors for long tasks. (while downloading of examples and API jars).
+
+# Release - Ver 1.2
+
+**New Features**
+
+* Support is added in Aspose Project wizard & Aspose Examples wizard for following new Aspose products:
+
+   1. Aspose.Diagram
+   2. Aspose.Tasks
 
 ## Release 1.1
 
 **New Features**
 
-Release v1.1 of Aspose Java plugin for JetBrains IDE, provides the support of getting Aspose Java API samples through **Aspose Example** option in New menu as following:
+This release of Aspose.Total Java for IntelliJ IDEA, provides sample example source codes for using Aspose Java APIs through Aspose Example - wizard (option in New Menu)
+
+By following the steps below:
 
 1.  First Create Java Project by using plugin provided Aspose Project Wizard
 2.  **Right Click** on Project or Select **File** Menu
@@ -44,7 +60,7 @@ Release v1.1 of Aspose Java plugin for JetBrains IDE, provides the support of ge
 
 Finally, the downloaded / created example is ready to be evaluated / enhanced as per your usage requirement.
 
-For the complete detail please check the following step by step wiki documentation, [click here](https://github.com/asposemarketplace/Aspose_for_JetBrains/wiki/Aspose-Example "AsposeExample")
+For the complete detail please check the following step by step wiki documentation, [click here](https://bitbucket.org/asposemarketplace/aspose-for-jetbrains/wiki/Aspose%20Example "AsposeExample")
 
 # How to configure source code of Aspose Project Wizard
 
@@ -56,14 +72,21 @@ Below simple steps will smoothly lead to successful configuration of Aspose Proj
 4.  Aspose for IntelliJ plugin code is now ready to enhance.
 ### Important Links
 
-*   [Aspose project Wizard for JetBrains](http://goo.gl/1DzKBe "Aspose project Wizard for JetBrains")
+*   [Aspose project Wizard for JetBrains (IntelliJ IDEA)](http://goo.gl/1DzKBe "Aspose project Wizard for JetBrains (IntelliJ IDEA)")
 
-*   [Aspose APIs Examples Integration with JetBrains](http://goo.gl/4D578h "Aspose Java Example") (new feature!)
+*   [Aspose APIs Examples
+    Integration with JetBrains (IntelliJ IDEA)](http://goo.gl/4D578h "Aspose Java Example")
 
-*   [Aspose Java Components](http://www.aspose.com/java/total-component.aspx)
+*   [Aspose Java
+    Components](http://www.aspose.com/java/total-component.aspx)
 
-*   [Download Aspose IntelliJ IDEA Plugin for Manual Installation](http://plugins.jetbrains.com/plugin/7461)
+*   [Download Aspose IntelliJ IDEA
+    Plugin for Manual Installation](http://plugins.jetbrains.com/plugin/7461)
 
-*   [Video tutorial showing how to create an Aspose for Java API project in IntelliJ IDEA](http://youtu.be/tQyk10MXbGw)
+*   [Video tutorial showing how to create an Aspose
+    for Java API project in IntelliJ IDEA](http://youtu.be/tQyk10MXbGw)
 
-*   [Video tutorial showing how to create an Aspose for Java API project in IntelliJ IDEA](http://goo.gl/u0mfZu)
+*   [Video tutorial showing how to create an Aspose for
+    Java API project in IntelliJ IDEA](http://goo.gl/u0mfZu)
+
+![](http://i.imgur.com/IB3pzFP.jpg)
