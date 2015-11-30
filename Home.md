@@ -1,4 +1,5 @@
-# Aspose.Total Java for IntelliJ IDEA (formerly: Aspose for JetBrains)
+# Aspose.Total Java for IntelliJ IDEA 
+## (formerly: Aspose for JetBrains)
 
 Aspose for JetBrains allows developers to create an Aspose Java project through plugin provided Aspose Project Wizard. The wizard enables the developers to select and download the latest Aspose libraries and samples / example codes of them.
 
